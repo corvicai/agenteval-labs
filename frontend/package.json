@@ -14,7 +14,7 @@
     "dependencies": {
         "@github/webauthn-json": "^2.1.1",
         "dompurify": "^3.5.1",
-        "firebase": "^12.8.0",
+        "firebase": "^13.5.1",
         "marked": "^18.0.4",
         "posthog-js": "^1.364.6",
         "vue": "^3.4.0",
